@@ -9,6 +9,7 @@ Kaggle profile: [seanbearden](https://www.kaggle.com/seanbearden)
 | Contest | What it is | Link |
 | --- | --- | --- |
 | Squares in Squares | Notebook: leaning rows, and how six squares fit where five should | [Notebook](https://www.kaggle.com/code/seanbearden/leaning-rows-six-squares-where-five-should-fit) |
+| Verifiable Quantum Circuit Compilation | Notebook: 1/√x in 36 qubits, where every Toffoli goes (public score 34.033) | [Notebook](https://www.kaggle.com/code/seanbearden/qcc-34-033-1-sqrt-x-where-every-toffoli-goes) |
 
 ## Coming
 
