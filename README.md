@@ -12,9 +12,14 @@ Kaggle profile: [seanbearden](https://www.kaggle.com/seanbearden)
 
 ## Coming
 
+Plans, not promises. Nothing here is published before its contest closes.
+
 | Contest | What | When |
 | --- | --- | --- |
 | Physical-Engineering's Last Exam | Agent harness for engineering problems | After the contest closes on January 5, 2027 |
+| Verifiable Quantum Circuit Compilation | Tools for checking and searching quantum circuits | After the contest closes on January 20, 2027 |
+| Generalist Gaming Agent | An agent that plays browser games it hasn't seen before | After the contest closes on March 1, 2027 |
+| March Machine Learning Mania 2027 | Win probabilities for the college basketball tournaments | After the 2027 contest closes, date not announced |
 
 ## Earlier work, 2023 and 2024
 
